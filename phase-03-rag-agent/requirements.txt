@@ -1,0 +1,10 @@
+pypdf
+pdfplumber
+pytesseract
+pdf2image
+pillow
+sentence-transformers
+chromadb
+groq
+python-dotenv
+gradio
