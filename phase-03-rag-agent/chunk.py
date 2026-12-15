@@ -5,8 +5,8 @@ from pathlib import Path
 INPUT = Path("output/parsed_pages.json")
 OUTPUT = Path("output/chunks.json")
 
-MAX_CHARS = 1800
-OVERLAP = 200
+MAX_CHARS = 1200
+OVERLAP = 150
 
 def clean(text: str) -> str:
     text = re.sub(r'\s+', ' ', text).strip()
