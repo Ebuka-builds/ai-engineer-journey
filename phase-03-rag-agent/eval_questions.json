@@ -1,0 +1,12 @@
+[
+  {"question": "What is bending moment?", "keyword": "bending moment"},
+  {"question": "What is shear force?", "keyword": "shear force"},
+  {"question": "What is sagging and hogging?", "keyword": "sagging"},
+  {"question": "What is stress?", "keyword": "stress"},
+  {"question": "What is strain?", "keyword": "strain"},
+  {"question": "What is Hooke's law?", "keyword": "Hooke"},
+  {"question": "What is Young's modulus?", "keyword": "ratio of tensile stress"},
+  {"question": "What is torsion?", "keyword": "torsion"},
+  {"question": "What is bulk modulus?", "keyword": "bulk modulus"},
+  {"question": "What is a simply supported beam?", "keyword": "simply supported"}
+]
